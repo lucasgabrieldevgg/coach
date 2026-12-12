@@ -3,7 +3,7 @@
 # 🥊 AI Coach — training that fits your life
 
 [![tests](https://github.com/lucasgabrieldevgg/coach/actions/workflows/ci.yml/badge.svg)](https://github.com/lucasgabrieldevgg/coach/actions/workflows/ci.yml)
-![suite](https://img.shields.io/badge/suite-118%20checks-brightgreen)
+![suite](https://img.shields.io/badge/suite-155%20checks-brightgreen)
 
 A coach **100% focused on training**: asks how your week really looks, builds the circuit around the equipment you have, alternates effort and rest, and ramps the load at the right pace — no drama, no guilt. (Inspired by a real training conversation that worked; no personal data, just the method and the vibe.)
 
@@ -38,7 +38,7 @@ It's a single file: download `index.html` and open in the browser (or serve it w
 ## Testing it
 ```bash
 npm ci
-npm test   # suite with 118 behavior checks (jsdom)
+npm test   # suite with 155 behavior checks (jsdom)
 ```
 Tests run automatically on push via GitHub Actions (badge up top).
 

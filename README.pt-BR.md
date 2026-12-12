@@ -3,7 +3,7 @@
 # 🥊 IA Coach — treino que cabe na tua vida
 
 [![testes](https://github.com/lucasgabrieldevgg/coach/actions/workflows/ci.yml/badge.svg)](https://github.com/lucasgabrieldevgg/coach/actions/workflows/ci.yml)
-![suíte](https://img.shields.io/badge/su%C3%ADte-118%20checks-brightgreen)
+![suíte](https://img.shields.io/badge/su%C3%ADte-155%20checks-brightgreen)
 
 Treinador **100% focado em treino**: pergunta como tua semana é de verdade, monta o circuito no lugar que você tem, alterna esforço e descanso, e sobe a carga no ritmo certo — sem drama e sem culpa. (Inspirado por uma conversa real de treino que funcionou; nenhum dado pessoal, só o método e o jeitão.)
 

@@ -6,7 +6,7 @@
   "scripts": {
     "test": "node tests/coach_test.cjs"
   },
-  "dependencies": {
+  "devDependencies": {
     "jsdom": "^29.1.1"
   }
 }
