@@ -437,7 +437,8 @@ const POLL='https://text.pollinations.ai/openai';
 const FILA_OR=['google/gemma-4-26b-a4b-it:free','inclusionai/ling-3.0-flash-vl:free','nex-agi/nex-n2.5-mini:free','nvidia/nemotron-3-super-120b-a12b:free'];
 const FILA_NV=['openai/gpt-oss-20b','nvidia/nemotron-3-super-120b-a12b'];
 let FAV={or:'',nv:''};
-function filas(){const or=[],nv=[];if(FAV.or)or.push(FAV.or);FILA_OR.forEach(m=>or.push(m));if(FAV.nv)nv.push(FAV.nv);FILA_NV.forEach(m=>nv.push(m));return{or,nv};}
+/* FAV só entra se estiver na allowlist do proxy (modelo velho/customizado seria recusado) */
+function filas(){const or=[],nv=[];if(FAV.or&&FILA_OR.includes(FAV.or))or.push(FAV.or);FILA_OR.forEach(m=>{if(!or.includes(m))or.push(m)});if(FAV.nv&&FILA_NV.includes(FAV.nv))nv.push(FAV.nv);FILA_NV.forEach(m=>{if(!nv.includes(m))nv.push(m)});return{or,nv};}
 const LIM_DIA=120;
 function contaUso(){const hoje=CZ.hojeISO();const d=ST.getJ('coach_uso')||{};return d.dia===hoje?(d.n||0):0}
 function usaUso(){const hoje=CZ.hojeISO();const d=ST.getJ('coach_uso')||{};const n=d.dia===hoje?(d.n||0)+1:1;ST.setJ('coach_uso',{dia:hoje,n});}
@@ -449,7 +450,7 @@ async function callAI(msgs){
               {nome:'pollinations',url:POLL,body:{}}];
   for(const t of tent){
     try{
-      const body=t.provider?{provider:t.provider,model:t.model,messages:msgs}:{model:t.model||undefined,messages:msgs};
+      const body=t.provider?{provider:t.provider,model:t.model,messages:msgs,max_tokens:1200}:{model:t.model||undefined,messages:msgs,max_tokens:1200};
       const r=await fetch(t.url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),signal:AbortSignal.timeout(90000)});
       if(!r.ok){erros.push(t.nome+' '+r.status);continue;}
       const d=await r.json();
