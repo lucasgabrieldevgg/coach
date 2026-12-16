@@ -2,13 +2,13 @@
 
 # 🥊 IA Coach — treino que cabe na tua vida
 
-[![testes](https://github.com/lucasgabrieldevgg/coach/actions/workflows/ci.yml/badge.svg)](https://github.com/lucasgabrieldevgg/coach/actions/workflows/ci.yml)
+[![testes](https://github.com/lucsdevgg/coach/actions/workflows/ci.yml/badge.svg)](https://github.com/lucsdevgg/coach/actions/workflows/ci.yml)
 ![suíte](https://img.shields.io/badge/su%C3%ADte-155%20checks-brightgreen)
 
 Treinador **100% focado em treino**: pergunta como tua semana é de verdade, monta o circuito no lugar que você tem, alterna esforço e descanso, e sobe a carga no ritmo certo — sem drama e sem culpa. (Inspirado por uma conversa real de treino que funcionou; nenhum dado pessoal, só o método e o jeitão.)
 
 ## 🌐 Teste agora
-**https://lucasgabrieldevgg.github.io/coach/** — abre direto no navegador, sem conta: teus dados ficam no teu aparelho.
+**https://lucsdevgg.github.io/coach/** — abre direto no navegador, sem conta: teus dados ficam no teu aparelho.
 
 ## Como funciona
 1. **Homepage → 8 PERGUNTAS CLÁSSICAS → RASCUNHO no chat**: "Começar: 8 perguntas rápidas" abre a tela de sempre (PERGUNTA 1 DE 8). Preencheu? O app **abre direto no 💬** com um **rascunho da tua semana** — nada entra no teu 🗺️ antes de você tocar em **✅ Confirmar plano**. Quer diferente? Fala no papo (a IA re-propõe, mesmo ciclo) ou troca os dias na mão no **✏️ editar dias**. Confirmou? As abas destravam, o coach anuncia o plano pelo teu nome e **continua perguntando no chat** (sono, horários — pra calibrar). No 🗺️, cada exercício tem link do YouTube no nome.
@@ -31,7 +31,7 @@ Treinador **100% focado em treino**: pergunta como tua semana é de verdade, mon
 - Funciona sem internet (plano, check-in, carga, timers e progresso são locais); a IA avisa honestamente quando a fila tá cheia
 - Suíte de testes: `npm test` (155 checks — homepage→perguntas→rascunho→editar/confirmar→chat, destrava-no-confirm, links do YouTube, timers e "como faz?")
 
-Feito por [lucasgabrieldevgg](https://github.com/lucasgabrieldevgg) 💚
+Feito por [lucsdevgg](https://github.com/lucsdevgg) 💚
 
 ## Como rodar
 É um arquivo só: baixe o `index.html` e abra no navegador (ou sirva com qualquer servidor estático). Funciona offline depois de carregado.

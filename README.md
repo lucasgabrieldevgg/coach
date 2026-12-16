@@ -2,13 +2,13 @@
 
 # 🥊 AI Coach — training that fits your life
 
-[![tests](https://github.com/lucasgabrieldevgg/coach/actions/workflows/ci.yml/badge.svg)](https://github.com/lucasgabrieldevgg/coach/actions/workflows/ci.yml)
+[![tests](https://github.com/lucsdevgg/coach/actions/workflows/ci.yml/badge.svg)](https://github.com/lucsdevgg/coach/actions/workflows/ci.yml)
 ![suite](https://img.shields.io/badge/suite-155%20checks-brightgreen)
 
 A coach **100% focused on training**: asks how your week really looks, builds the circuit around the equipment you have, alternates effort and rest, and ramps the load at the right pace — no drama, no guilt. (Inspired by a real training conversation that worked; no personal data, just the method and the vibe.)
 
 ## 🌐 Try it now
-**https://lucasgabrieldevgg.github.io/coach/** — opens right in the browser, no account: your data stays on your device.
+**https://lucsdevgg.github.io/coach/** — opens right in the browser, no account: your data stays on your device.
 
 ## How it works
 1. **Homepage → 8 CLASSIC QUESTIONS → DRAFT in the chat**: "Start: 8 quick questions" opens the usual screen (QUESTION 1 OF 8). Done? The app **drops you straight into the 💬** with a **draft of your week** — nothing enters your 🗺️ until you tap **✅ Confirm plan**. Want it different? Just say it in the chat (the AI re-proposes, same cycle) or move the days yourself with **✏️ edit days**. Confirmed? Tabs unlock, the coach announces the plan by your name and **keeps asking in the chat** (sleep, schedule — to calibrate). On 🗺️, every exercise has a YouTube link in its name.
@@ -30,7 +30,7 @@ A coach **100% focused on training**: asks how your week really looks, builds th
 - Works offline (plan, check-in, load, timers and progress are local); the AI honestly tells you when the queue is full
 - Test suite: `npm test` (155 checks — homepage→questions→draft→edit/confirm→chat, unlock-on-confirm, YouTube links, timers and "how do I do it?")
 
-Made by [lucasgabrieldevgg](https://github.com/lucasgabrieldevgg) 💚
+Made by [lucsdevgg](https://github.com/lucsdevgg) 💚
 
 ## Running it
 It's a single file: download `index.html` and open in the browser (or serve it with any static server). Works offline once loaded.
