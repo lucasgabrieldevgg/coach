@@ -1,0 +1,14 @@
+# IA Coach
+
+> Coach de treino com IA no navegador: 8 perguntas clássicas montam um rascunho da sua semana, você confirma o plano e treina com circuitos A/B, timers guiados, vídeos do YouTube pelo nome do exercício e acompanhamento de progresso. Sem conta: seus dados ficam no seu aparelho.
+
+Site: https://coach-lucsdevgg.vercel.app/
+Código-fonte (MIT): https://github.com/lucsdevgg/coach
+
+## Páginas principais
+- Início / app: https://coach-lucsdevgg.vercel.app/
+- Privacidade: https://coach-lucsdevgg.vercel.app/privacy.html
+
+## Notas
+- Arquivo único (HTML/CSS/JS), sem backend próprio; plano, check-ins, timers e progresso vivem no localStorage.
+- O chat com a IA usa uma fila gratuita (proxy próprio + fallback); quando a fila está cheia, o app avisa honestamente.
